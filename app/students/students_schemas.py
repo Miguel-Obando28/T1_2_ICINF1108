@@ -30,3 +30,5 @@ class UpdateStudentDto(BaseModel):
     )
     email: EmailStr | None = None
     age: int | None = Field(default=None, ge=18, le=99)
+
+    
